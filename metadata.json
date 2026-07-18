@@ -1,0 +1,6 @@
+{
+  "name": "Brew Haven",
+  "description": "A modern, luxury, fully responsive Coffee Shop website with an online ordering system, sensory order tracking, and an interactive AI barista.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

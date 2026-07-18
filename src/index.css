@@ -1,0 +1,139 @@
+@import "tailwindcss";
+
+@theme {
+  --color-coffee-dark: #3E2723;
+  --color-coffee-medium: #5D4037;
+  --color-coffee-light: #8D6E63;
+  --color-caramel: #B77945;
+  --color-cream: #F8F4E8;
+  --color-cream-dark: #EFEAE0;
+  --color-gold: #D4A373;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-cream);
+    color: var(--color-coffee-dark);
+    margin: 0;
+    box-sizing: border-box;
+  }
+}
+
+/* Luxury Clean Minimalism Core Theme Classes */
+.luxury-container {
+  border: 12px solid #D4A373;
+}
+
+.luxury-header {
+  height: 80px;
+  border-bottom: 1px solid rgba(183, 121, 69, 0.2);
+}
+
+.luxury-logo {
+  font-family: "Georgia", var(--font-serif);
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.luxury-nav-link {
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  font-weight: 500;
+}
+
+.serif-title {
+  font-family: "Georgia", var(--font-serif);
+  font-size: 72px;
+  line-height: 0.9;
+  color: #3E2723;
+}
+
+.accent-text {
+  color: #B77945;
+  font-style: italic;
+}
+
+.menu-item-card {
+  background: white;
+  padding: 20px;
+  border: 1px solid #F0E6D2;
+  transition: all 0.3s ease;
+}
+
+.menu-item-card:hover {
+  border-color: #D4A373;
+  transform: translateY(-2px);
+}
+
+.btn-primary-luxury {
+  background: #3E2723;
+  color: white;
+  padding: 12px;
+  text-transform: uppercase;
+  font-size: 11px;
+  letter-spacing: 1px;
+  border: none;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.btn-primary-luxury:hover {
+  background: #B77945;
+}
+
+.btn-secondary-luxury {
+  background: white;
+  border: 1px solid #3E2723;
+  color: #3E2723;
+  padding: 12px;
+  text-transform: uppercase;
+  font-size: 11px;
+  letter-spacing: 1px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.btn-secondary-luxury:hover {
+  background: #3E2723;
+  color: white;
+}
+
+.badge-luxury {
+  background: #B77945;
+  color: white;
+  padding: 4px 8px;
+  font-size: 10px;
+  text-transform: uppercase;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.price-text {
+  font-family: "Georgia", var(--font-serif);
+  font-weight: 700;
+  color: #B77945;
+}
+
+.order-tracking-card {
+  background: #F8F4E8;
+  padding: 15px;
+  border-top: 1px solid #D4A373;
+  font-size: 11px;
+}
+
+.luxury-progress-bar {
+  height: 4px;
+  background: #E0D6C5;
+  position: relative;
+}
+
+.luxury-progress-fill {
+  height: 100%;
+  background: #D4A373;
+}
